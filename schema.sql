@@ -1,8 +1,8 @@
 -- Create database
-CREATE DATABASE cse3100_testA1;
+CREATE DATABASE cse3104_testA1;
 GO
 
-USE cse3100_testA1;
+USE cse3104_testA1;
 GO
 
 -- Create login and user
